@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JC Auto Peças</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagens/logo_titulo.svg">
+</head>
+<body>
+    <!-- cabeçalho da pag -->
+    <header id="cabecalho">
+            <!-- imagem -->
+                <a href="index.html"><img src="imagens/logo.png" alt="" style="width: 260px;"></a>
+            <!-- links -->
+            <nav class="nav-links">
+                <a href="#cliente">Cliente</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#localizacao">Localização</a>
+                <a href="#contato">Contato</a>
+                <a href="#inicio">Início</a>
+            </nav>
+    </header>
+
+    <main>
+        <!-- seção inicio -->
+        <section id="inicio">
+                <img src="imagens/boneco.png" alt="" style="height: 580px; width: 580px;">
+                
+                <div class="conteudo-inicio">
+                    <h1>Sempre a melhor opção</h1>
+                    <p class="paragrafo">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi mollitia labore, 
+                    laborum maxime placeat asperiores nemo! Consectetur aut, tempore impedit, rerum
+                    expedita nulla quod ea ratione pariatur, error unde quaerat. Lorem ipsum, 
+                    dolor sit amet consectetur adipisicing elit. Quis doloribus hic sunt facere eius.
+                    Repellendus accusamus tempore dolor at reprehenderit commodi asperiores porro omnis dicta, aut vitae quae tenetur
+                     obcaecati?</p>
+                    <a class="botao" target="_blank" href="https://wa.me/8737623744">Entre em contato</a>
+                    <a class="botao-servico" href="#servicos">Serviços</a>
+                </div>
+                
+                <img class="absolute" src="imagens/shape.svg" alt="">
+        
+        </section>
+
+        <!-- seção contato -->
+        <section id="contato">
+            <div class="">
+                <h1>Contato</h1>
+                <ul>
+                    <li class="item1"><a target="_blank" href="ttps://wa.me/8737623744">(87) 3762-3744</a></li>  
+                    <li class="item2"><a target="_blank" href="https://www.instagram.com/jc.autopecas_/">jc.autopecas</a></li>
+                    <li class="item3"><a target="_blank" href="https://gmail/jcmpecas@gmail.com">jcmpecas@gmail.com</a></li>
+                    <li class="item4"><a target="_blank" href="https://www.facebook/jcautopeças">JC auto Peças</a></li>
+                </ul>
+            </div>
+
+            <img src="imagens/contato.png" alt="" width="500px" height="560px">
+        </section>
+
+
+        <!-- seção localização -->
+        <section id="localizacao">
+            <h1 style="padding-bottom: 10px;">Localização</h1>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1008228.0910096286!2d-36.801002697854365!3d-9.209280442915572!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7070d0845081665%3A0x591c06220c5eebb1!2sJC%20Auto%20Pe%C3%A7as!5e0!3m2!1spt-BR!2sbr!4v1732120776966!5m2!1spt-BR!2sbr"
+             width="720" height="420" style="border: solid 1px black; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            
+            <p style="width: 550px; margin: auto;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex numquam amet recusandae deleniti eligendi consequuntur, 
+            culpa maiores expedita maxime dicta autem, sunt animi ut reiciendis esse rerum! Alias, 
+            doloremque minus?</p>
+            
+            <img class="absolute" src="imagens/shape.svg" alt="">
+
+        </section>
+
+        <!-- seção serviços -->
+        <section id="servicos">
+            <img src="imagens/servicos.jpg" alt="" width="620px" height="560px">
+            
+            <div>
+                <h1>Serviços</h1>
+                <ol>
+                    <li class="icone">Instalação e Manutenção de Ar-condicionado</li>
+                    <li class="icone">Troca de filtro e higienização</li>
+                    <li class="icone">Carga de gás</li>
+                    <li class="icone">Suspensão</li>
+                    <li class="icone">injeção eletrônica</li>
+                    <li class="icone">Embreagem</li>
+                    <li class="icone">Troca de óleo</li>
+                    <li class="icone">Peças automotivas</li>
+                </ol>
+            </div>
+    
+        </section>
+
+        <!-- seção cliente -->
+        <section id="cliente">
+            <h1>Cadastro para receber novidades!</h1>
+            <!-- formulario utilizado para pegar os dados do cliente -->
+            <form action="dados.html" method="get">
+                    <!-- input do nome -->
+                    <div class="form">
+                        <label for="">Nome</label>
+                        <input type="text" name="nome" id="nome">
+                    </div>
+
+                    <!-- input do e-mail -->
+                    <div class="form">
+                        <label for="">e-mail</label>
+                        <input type="text" name="email" id="email">
+                    </div>
+
+                    <!-- input do e-mail -->
+                    <div class="form">
+                        <label for="">telefone</label>
+                        <input type="tel" name="telefone" id="telefone">
+                    </div>
+
+                    <!-- select da cidade -->
+                    <div class="form">
+                            <label for="">Cidade</label>
+                            <select name="cidade" id="cidade" required>
+                                <option value="">selecione sua cidade</option>
+                                <option value="Garanhuns">Garanhuns</option>
+                                <option value="Iati">Iati</option>
+                                <option value="Caétes">Caétes</option>
+                                <option value="Canhotinho">Canhotinho</option>
+                                <option value="Quipapá">Quipapá</option>
+                                <option value="Saloá">Saloá</option>
+                                <option value="Paranatama">Paranatama</option>
+                                <option value="Bom Conselho">Bom Conselho</option>
+                                <option value="Paranatama">Paranatama</option>
+                                <option value="São João">São João</option>
+                            </select>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <label style="font-weight: bold;" for="">Com o que podemos ajudar?</label>
+                    
+                        <label for="autopecas">Autopeças
+                        <input type="checkbox" name="ajuda" id="autopecas" value="autopecas">
+                        </label>
+                    
+                        <label for="oficina">Oficina
+                        <input type="checkbox" name="ajuda" id="oficina" value="oficina">
+                        </label>
+                    </div> 
+                    
+                    <div>
+                        <button class="botao-enviar">Enviar</button>
+                        <button class="botao-transparente" type="reset">Limpar</button>
+                    </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- rodapé -->
+    <footer>
+        <div class="rodapé-principal">
+            <ul>
+                <li class="item1"><a target="_blank" href="https://wa.me/8737623744">(87) 3772-3744</a></li>  
+                <li class="item2"><a target="_blank" href="https://www.instagram.com/jc.autopecas_/">jc.autopecas</a></li>
+                <li class="item3"><a target="_blank" href="https://www.gmail/jcmpecas@gmail">jcmpecas@gmail.com</a></li>
+                <li class="item4"><a target="_blank" href="https://www.facebook/jcautopeças">JC auto Peças</a></li>
+            </ul>
+             <!-- imagem -->
+             <a href="index.html"><img src="imagens/logo.png" alt="" style="width: 260px;"></a>
+             <!-- links -->
+             <nav>
+                 <a href="#cliente">Cliente</a>
+                 <a href="#servicos">Serviços</a>
+                 <a href="#localizacao">Localização</a>
+                 <a href="#contato">Contato</a>
+                 <a href="#inicio">Início</a>
+             </nav>
+        </div>
+
+        <div class="rodapé">
+            <p>Desenvolvido por <a href="https://www.linkedin.com/in/leonardo0503">@Leonardo Bernardo Maciel</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

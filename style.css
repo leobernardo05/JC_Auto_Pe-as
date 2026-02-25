@@ -1,0 +1,374 @@
+/* formatações gerais */
+* {
+    box-sizing: border-box;
+    font-family: 'Montserrat';
+    margin: 0;
+    padding: 0; 
+ }
+
+ body {
+    background-color: white;
+}
+
+.container {
+    margin: 10px 80px;
+}
+
+a {
+    text-decoration: none;
+}
+/* cabeçalho */
+header {
+    height: 142px;
+    background-color: #1e457c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 80px;
+}
+
+
+header nav a {
+    float: right;
+    color: white;
+    padding: 12px 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+header nav a:hover{
+    background-color: white;
+    color: #1e457c;
+    border: 2px solid #bb1817;
+    border-radius: 10px;
+}
+
+/* formatão inicio */
+#inicio {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 24px 80px 128px 88px;
+    position: relative;
+}
+
+.conteudo-inicio {
+    justify-items: center;
+    width: 620px;
+    float: right;
+    justify-content: center;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 42px;
+    margin-bottom: 32px;
+    color: #1e457c;
+}
+
+.paragrafo {
+    font-weight: 400;
+    line-height: 160%;
+    margin-bottom: 42px;
+}
+ 
+
+.botao {
+    font-weight: 800;
+    color: white;
+    padding: 20px;
+    background-color: #bb1817;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-right: 5px;
+}
+
+.botao:hover, .botao-servico:hover {
+    color: white;
+    border: 1px solid #bb1817;
+    background-color: #1e457c;
+ 
+}
+
+.botao-servico{
+    font-weight: 800;
+    padding: 20px;
+    color: #1e457c;
+    background-color: white;
+    border: 1px solid #1e457c;
+    border-radius: 10px;
+}
+
+.absolute {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: -10;
+    filter: hue-rotate(210deg) saturate(150%) brightness(90%);
+}
+
+/* formatação contato */
+#contato, #servicos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 80px 142px 88px;
+    position: relative;
+    gap: 64px;
+    border-top:0.5px solid #1e457c;
+}
+
+ul {
+    list-style: none;
+    padding-left: 40px;
+    font-size: 26px;
+}
+
+.item1 {
+    background-image: url(imagens/phone-solid.svg);
+}
+
+.item2 {
+    background-image: url(imagens/instagram-brands-solid.svg);
+}
+.item3 {
+    background-image: url(imagens/envelope-solid.svg);
+}
+.item4 {
+    background-image: url(imagens/square-facebook-brands-solid.svg);
+}
+
+ul li {
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 25px 25px;
+    padding-left: 32px;
+    margin-bottom: 20px;
+}
+
+#contato ul li a {
+    color: black;   
+}
+
+#contato ul li a:hover {
+    color: #1e457c;
+    text-decoration: underline;  
+}
+
+/* formatação localização */
+#localizacao {
+    display: block;
+    text-align: center;
+    position: relative;
+    padding: 24px 80px 142px 88px;
+    border-top:0.5px solid #1e457c;
+}
+
+/* formatação serviços */
+
+#servicos h1{
+    text-align: center;
+}
+
+#servicos ol {
+    margin-left: 50px;
+    background-color: azure;
+    list-style: none;
+    border: 3px dotted #1e457c;
+    border-radius: 20px;
+    padding: 10px 30px;
+}
+
+#servicos ol li {
+    padding: 15px;
+    font-weight: 600;
+}
+
+#servicos .icone {
+    background-image: url(imagens/engrenagem.svg);
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 25px;
+    padding-left: 32px;
+}
+
+/* cliente */
+
+#cliente {
+    display: block;
+    padding: 24px 80px 142px 88px;
+    border-top: 0.5px solid #1e457c;
+}
+
+#cliente h1{
+    text-align: center;
+}
+
+#cliente form {
+    margin: auto;
+    padding: 20px;
+    background-color: azure;
+    border: 1px solid #1e457c;
+    border-radius: 10px;
+    width: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.form {
+  margin-bottom: 20px;
+}
+
+.form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #1e457c;
+}
+
+.form input, .form select {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-checkbox label{
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #1e457c;
+}
+
+#cliente .botao-enviar {
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 12px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    background-color: #1e457c;
+    border: 0.5px solid #bb1817;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao-transparente {
+    display: block;
+    width: 50%;
+    margin: auto;
+    padding: 10px;
+    font-weight: bold;
+    color: #1e457c;
+    border: 1px solid #1e457c;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: azure;
+}
+
+#cliente .botao-enviar:hover {
+    background-color: #bb1817;
+}
+
+#cliente .botao-transparente:hover {
+    background-color: rgba(250, 89, 31, 0.671);
+    color: white;
+}
+
+/*Formatação seção dados*/
+#dados {
+    display: block;
+    align-items: center;
+    height: 100%;
+    padding: 24px 80px 128px 88px;
+    border: 1px solid red;
+}
+
+#dados h1 {
+    text-align: center;
+}
+
+/* tabela */
+
+table {
+    width: 60%;
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+th, td {
+    padding: 20px;
+}
+
+th {
+    background-color: azure;
+    font-weight: bold;
+}
+
+td:hover {
+    background-color: #1e457c;
+    color: white;
+}
+
+/* rodapé */
+footer {
+    width: 100%;
+    background-color: #1e457c;
+}
+
+footer .rodapé-principal {
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+   margin-left: 64px;
+   margin-right: 64px;
+}
+
+footer .rodapé-principal a{
+    display: flex;
+    color: white;
+    font-size: 16px;
+    padding: 8px;
+    font-weight: 600;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-right: 64px;
+}
+
+footer .rodapé-principal nav {
+    padding: 20px;
+    border: 1px dotted white;
+    border-radius: 5px;
+}
+
+footer .rodapé-principal a:hover {
+    text-decoration: underline;
+    color: #bb1817;
+}
+
+footer .rodapé{
+    background-color: #bb1817;    
+    height: 42px;
+    color: white;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+footer .rodapé a{
+    font-weight: 600;
+    color: white;
+}
+
+footer .rodapé a:hover{
+    text-decoration: underline;
+    color: #1e457c;
+}
+
+
+
+
+
+
